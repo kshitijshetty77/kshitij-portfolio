@@ -1,0 +1,265 @@
+
+:root {
+  --neon: #37f5d4;
+  --purple: #9c6bff;
+  --muted: #9baac2;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 6%;
+  background: rgba(8, 11, 22, 0.95);
+  border-bottom: 1px solid #26304a;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(16px);
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--neon);
+}
+
+.logo span, h1 span {
+  color: var(--purple);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  font-size: 14px;
+  color: var(--muted);
+  transition: .3s;
+}
+
+nav a:hover, nav a.active {
+  color: var(--neon);
+  text-shadow: 0 0 12px #37f5d477;
+}
+
+main {
+  min-height: 78vh;
+  background:
+    radial-gradient(ellipse at 85% 20%, #50258230, transparent 40%),
+    radial-gradient(ellipse at 10% 80%, #0c877b16, transparent 40%);
+}
+
+.hero {
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 75px 9%;
+}
+
+.hero > div:first-child {
+  max-width: 670px;
+}
+
+.eyebrow {
+  color: var(--neon);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.hero h2 {
+  color: #b2c7df;
+  font-size: 24px;
+}
+
+p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--neon);
+  color: #06131b;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-weight: 700;
+  box-shadow: 0 0 24px #37f5d440;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 35px #37f5d488;
+}
+
+.btn.outline {
+  background: transparent;
+  color: var(--neon);
+  border: 1px solid var(--neon);
+}
+
+.avatar {
+  width: 270px;
+  height: 270px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 3px solid var(--neon);
+  background: linear-gradient(135deg, #172a40, #27143e);
+  box-shadow: 0 0 35px #37f5d455, inset 0 0 40px #37f5d422;
+  animation: float 4s ease-in-out infinite;
+}
+
+.avatar span {
+  font-size: 90px;
+  font-weight: 800;
+  color: var(--neon);
+  text-shadow: 0 0 25px #37f5d477;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+.page {
+  max-width: 1150px;
+  margin: auto;
+  padding: 65px 25px;
+}
+
+.page > h1 {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 45px;
+}
+
+.page > h2 {
+  margin-top: 35px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.card, .skill {
+  background: #11182b;
+  border: 1px solid #293750;
+  border-radius: 16px;
+  padding: 27px;
+  transition: .3s;
+}
+
+.card:hover, .skill:hover {
+  transform: translateY(-6px);
+  border-color: var(--neon);
+  box-shadow: 0 0 25px #37f5d422;
+}
+
+.card h2 {
+  color: var(--neon);
+  font-size: 22px;
+}
+
+.card h3 {
+  color: #d5c5ff;
+  font-size: 17px;
+}
+
+.card small {
+  color: var(--neon);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 17px;
+}
+
+.skill {
+  color: #e6f5ff;
+  text-align: center;
+  font-weight: 600;
+}
+
+.project-symbol {
+  font-size: 40px;
+  color: var(--purple);
+}
+
+.contact {
+  max-width: 650px;
+  margin: auto;
+  text-align: center;
+}
+
+.contact a:not(.btn) {
+  color: var(--neon);
+  overflow-wrap: anywhere;
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
+  color: var(--muted);
+  border-top: 1px solid #26304a;
+}
+
+@media (max-width: 800px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 50px 7%;
+  }
+
+  .actions {
+    justify-content: center;
+  }
+
+  .avatar {
+    width: 210px;
+    height: 210px;
+  }
+
+  .avatar span {
+    font-size: 65px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .avatar {
+    animation: none;
+  }
+}
