@@ -263,3 +263,184 @@ footer {
     animation: none;
   }
 }
+
+
+/* Neon portfolio homepage */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  min-height: 80vh;
+  padding: 80px 8%;
+  background:
+    radial-gradient(circle at 80% 45%, #00f5d414, transparent 40%),
+    #080e1e;
+}
+
+.hero-text {
+  max-width: 650px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #36f5d5;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  background: #36f5d5;
+  border-radius: 50%;
+  box-shadow: 0 0 15px #36f5d5;
+}
+
+.hero .hero-title {
+  font-size: clamp(52px, 6vw, 90px);
+  line-height: 1.1;
+  font-weight: 800;
+  margin: 28px 0;
+  letter-spacing: -2px;
+  color: #ffffff;
+}
+
+.hero .hero-title span {
+  color: #36f5d5;
+  text-shadow: 0 0 25px #36f5d533;
+}
+
+.hero-text h2 {
+  font-size: 24px;
+  color: #b3c4dc;
+  font-weight: 500;
+}
+
+.hero-text p {
+  max-width: 550px;
+  font-size: 16px;
+  color: #93a4bd;
+  line-height: 1.9;
+}
+
+/* Glowing circular KS logo */
+
+.hero-visual {
+  width: 350px;
+  height: 350px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-outer-ring {
+  width: 330px;
+  height: 330px;
+  border: 2px dashed #36f5d555;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: spin 30s linear infinite;
+}
+
+.hero-inner-circle {
+  width: 265px;
+  height: 265px;
+  border: 2px solid #36f5d5;
+  border-radius: 50%;
+  background: radial-gradient(circle, #193550, #102136);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    0 0 35px #36f5d533,
+    inset 0 0 35px #36f5d522;
+  animation: spin 30s linear infinite reverse;
+}
+
+.hero-inner-circle span {
+  font-size: 100px;
+  font-weight: 800;
+  color: #36f5d5;
+  text-shadow: 0 0 25px #36f5d555;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Portfolio statistics */
+
+.hero-stats {
+  display: flex;
+  gap: 35px;
+  margin-top: 55px;
+  flex-wrap: wrap;
+}
+
+.hero-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hero-stats strong {
+  font-size: 28px;
+  color: #36f5d5;
+}
+
+.hero-stats span {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 50px 6%;
+    gap: 30px;
+  }
+
+  .hero-visual {
+    width: 260px;
+    height: 260px;
+  }
+
+  .hero-outer-ring {
+    width: 250px;
+    height: 250px;
+  }
+
+  .hero-inner-circle {
+    width: 200px;
+    height: 200px;
+  }
+
+  .hero-inner-circle span {
+    font-size: 75px;
+  }
+
+  .hero-stats,
+  .actions {
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-outer-ring,
+  .hero-inner-circle {
+    animation: none;
+  }
+}
+
