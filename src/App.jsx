@@ -23,27 +23,70 @@ const experiences = [
   }
 ];
 
+
 function Home() {
   return (
     <section className="hero">
-      <div>
-        <span className="eyebrow">● SYSTEM ADMINISTRATOR & DEVELOPER</span>
-        <h1>Hi, I'm <span>Kshitij Shetty.</span></h1>
+      <div className="hero-text">
+        <span className="eyebrow">
+          <span className="status-dot"></span>
+          SYSTEM ADMINISTRATOR & DEVELOPER
+        </span>
+
+        <h1 className="hero-title">
+          KSHITIJ
+          <br />
+          <span>SHETTY.</span>
+        </h1>
+
         <h2>Securing Systems. Building Experiences.</h2>
+
         <p>
           B.Sc. Information Technology graduate with experience
-          in system administration, web development, programming
+          in system administration, web development, programming,
           and database management.
         </p>
+
         <div className="actions">
-          <NavLink to="/projects" className="btn">Explore Projects →</NavLink>
-          <NavLink to="/contact" className="btn outline">Contact Me</NavLink>
+          <NavLink to="/projects" className="btn">
+            Explore My Work →
+          </NavLink>
+
+          <NavLink to="/contact" className="btn outline">
+            Contact Me
+          </NavLink>
+        </div>
+
+        <div className="hero-stats">
+          <div>
+            <strong>3</strong>
+            <span>Professional Roles</span>
+          </div>
+
+          <div>
+            <strong>9.5</strong>
+            <span>CGPA</span>
+          </div>
+
+          <div>
+            <strong>2026</strong>
+            <span>Graduate</span>
+          </div>
         </div>
       </div>
-      <div className="avatar"><span>KS</span></div>
+
+      {/* Neon KS logo - no image required */}
+      <div className="hero-visual">
+        <div className="hero-outer-ring">
+          <div className="hero-inner-circle">
+            <span>KS</span>
+          </div>
+        </div>
+      </div>
     </section>
   );
 }
+
 
 function About() {
   return (
